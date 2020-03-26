@@ -1,5 +1,4 @@
-X.PagedList.EF contains custom PagedList which support lambda function for EF queries.
-
+[X.PagedList.EF](https://www.nuget.org/packages/X.PagedList.EF/) contains custom PagedList which support lambda function for EF queries.
 
 If you're using Entity Framework 6, you can switch to using lambda expressions with Skip and Take. The benefit here is that LINQ+EF will recognize your Skip and Take values as parameters that can be passed to a compiled query.
 
