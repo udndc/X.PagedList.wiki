@@ -6,7 +6,7 @@ Welcome to the X.PagedList wiki!
 * [X.PagedList.Mvc.Core](X.PagedList.Mvc.Core)
 * [X.PagedList.EF](X.PagedList.EF)
 * [Use PagedList in ASP.NET and ASP.NET Core](Use-in-ASP.NET-and-ASP.NET-Core)
-
+* [Known Issues](Known-issues)
 
 ## What is this?
 This is fork of Troy's project  PagedList(https://github.com/troygoode/PagedList).
