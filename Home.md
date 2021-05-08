@@ -1,11 +1,9 @@
 Welcome to the X.PagedList wiki!
 
 * [X.PagedList](X.PagedList)
-* [X.PagedList.Web.Common](X.PagedList.Web.Common)
-* [X.PagedList.Mvc](X.PagedList.Mvc)
 * [X.PagedList.Mvc.Core](X.PagedList.Mvc.Core)
 * [X.PagedList.EF](X.PagedList.EF)
-* [Use PagedList in ASP.NET and ASP.NET Core](Use-in-ASP.NET-and-ASP.NET-Core)
+* [Use PagedList in ASP.NET Core](Use-in-ASP.NET-and-ASP.NET-Core)
 * [Known Issues](Known-issues)
 
 ## What is this?
