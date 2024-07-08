@@ -1,6 +1,5 @@
 ## How do I use it?
-
-First of all, you need install proper version for [ASP.NET Core](X.PagedList.Mvc.Core) projects.
+Install [X.PagedList.Mvc.Core](http://nuget.org/List/Packages/X.PagedList.Mvc.Core) via [NuGet](http://nuget.org) - that will automatically install [X.PagedList](https://nuget.org/packages/X.PagedList/) as well.
 
 ### Next steps
 1. In your controller code, call **ToPagedList** off of your IEnumerable/IQueryable passing in the page size and which page you want to view.
