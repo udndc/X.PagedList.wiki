@@ -1,28 +1,17 @@
 X.PagedList is a library for paging through collections of data in .NET applications. This library provides easy-to-use and flexible methods for creating paged lists from existing collections. It can be used with any .NET application where pagination is needed, providing features to support server-side and client-side paging.
 
-## Features
+## Installation
+Install [X.PagedList](http://nuget.org/List/Packages/X.PagedList) from NuGet. 
+
+## How use library
+
+### Features
 
 - **IPagedList Interface**: Defines the properties and methods required for a paged list.
 - **PagedList Class**: Implements `IPagedList` and provides functionalities to split collections into pages.
 - **PagedListMetaData Class**: Contains metadata information about a paged list.
 - **PagedListExtensions Class**: Provides extension methods for creating paged lists.
 - **BasePagedList Class**: An abstract base class that provides common functionalities for paged lists.
-
-## Installation
-
-You can install X.PagedList via NuGet:
-
-```sh
-Install-Package X.PagedList
-```
-
-Or via the .NET CLI:
-
-```sh
-dotnet add package X.PagedList
-```
-
-## Usage
 
 ### Creating a Paged List
 
