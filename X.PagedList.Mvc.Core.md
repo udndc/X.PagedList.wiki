@@ -1,7 +1,7 @@
-## How do I use it?
+## How install
 Install [X.PagedList.Mvc.Core](http://nuget.org/List/Packages/X.PagedList.Mvc.Core) via [NuGet](http://nuget.org) - that will automatically install [X.PagedList](https://nuget.org/packages/X.PagedList/) as well.
 
-### Next steps
+## Next steps
 1. In your controller code, call **ToPagedList** off of your IEnumerable/IQueryable passing in the page size and which page you want to view.
 2. Pass the result of **ToPagedList** to your view where you can enumerate over it - its still an IEnumerable, but only contains a subset of the original data.
 3. Call **Html.PagedListPager**, passing in the instance of the PagedList and a function that will generate URLs for each page to see a paging control.
