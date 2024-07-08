@@ -1,1 +1,0 @@
-There should be an example like [PagedList Example](https://github.com/troygoode/PagedList/blob/master/README.markdown#example).
